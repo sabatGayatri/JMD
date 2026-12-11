@@ -22,29 +22,29 @@ export function AboutPreviewSection() {
           <p className="text-xs font-medium uppercase tracking-[0.3em] text-charcoal/70">About Jai Mata Di</p>
           <h2
             id="about-preview-heading"
-            className="mt-5 font-serif text-4xl leading-[1.1] text-balance sm:text-5xl"
+            className="mt-4 font-serif text-4xl leading-[1.1] text-balance sm:text-5xl"
           >
             A Legacy of Trust. A Future of Possibilities.
           </h2>
-          <p className="mt-5 text-sm font-semibold uppercase tracking-[0.12em] text-charcoal/75">
+          <p className="mt-4 text-sm font-semibold uppercase tracking-[0.12em] text-charcoal/75">
             26 Years of Experience | Second-Generation Real Estate Business
           </p>
-          <p className="mt-5 text-base leading-relaxed text-charcoal/75 sm:text-lg">
+          <p className="mt-3 text-base leading-relaxed text-charcoal/75 sm:text-lg">
             Built on 26 years of experience and carried forward by the second generation, Jai Mata Di Real Estate
             Agency brings together traditional values, market understanding and a modern approach to real estate.
           </p>
-          <p className="mt-4 text-base leading-relaxed text-charcoal/75 sm:text-lg">
+          <p className="mt-3 text-base leading-relaxed text-charcoal/75 sm:text-lg">
             With a focus on under-construction and ready-to-move-in properties across Mumbai, we help customers explore
             residential and commercial opportunities with transparency and confidence.
           </p>
-          <p className="mt-4 text-base leading-relaxed text-charcoal/75 sm:text-lg">
+          <p className="mt-3 text-base leading-relaxed text-charcoal/75 sm:text-lg">
             Our approach is simple: understand your requirements, guide you through your property journey and make
             discovering the right property a smoother experience.
           </p>
-          <p className="mt-5 font-serif text-xl leading-snug text-charcoal">
+          <p className="mt-4 font-serif text-xl leading-snug text-charcoal">
             Your property journey, backed by experience and built on trust.
           </p>
-          <Link href="/about" className={cn(siteButtonVariants({ tone: 'outline' }), 'mt-10 px-8 py-3.5')}>
+          <Link href="/about" className={cn(siteButtonVariants({ tone: 'outline' }), 'mt-6 px-8 py-3.5')}>
             Know More About Us
           </Link>
         </Reveal>
