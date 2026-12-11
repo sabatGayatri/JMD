@@ -7,7 +7,6 @@ import { HeroSection } from '@/components/home/hero-section'
 import { PropertyCategoriesSection } from '@/components/home/property-categories-section'
 import { ServicesSection } from '@/components/home/services-section'
 import { WhyChooseSection } from '@/components/home/why-choose-section'
-import { ZeroBrokerageHighlight } from '@/components/home/zero-brokerage-highlight'
 import { SITE } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -42,7 +41,6 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <HeroSection />
-      <ZeroBrokerageHighlight />
       <FeaturedPropertiesSection />
       <AboutPreviewSection />
       <PropertyCategoriesSection />

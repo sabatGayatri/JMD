@@ -103,6 +103,8 @@ export default async function PropertyDetailPage({ params }: PropertyPageProps) 
                   sourcePage={`/properties/${property.slug}`}
                   propertyName={property.title}
                   propertyId={property.id}
+                  propertyLocation={property.location}
+                  propertyConfiguration={property.specifications?.bhk}
                   defaultEnquiryType="buying"
                   variant="property"
                 />

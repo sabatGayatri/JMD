@@ -57,9 +57,9 @@ export default function AboutPage() {
           </Reveal>
           <Reveal delay={120} className="space-y-6 text-lg leading-relaxed text-charcoal/80 lg:col-span-6 lg:col-start-7">
             <p>
-              Jai Mata Di Real Estate Agency works with customers who want a clear, well-organised way to explore
-              property. We present opportunities across residential and commercial categories and help you understand
-              which options fit your goals.
+              With 26 years of experience, Jai Mata Di Real Estate Agency is a second-generation business helping
+              customers explore property with a clear, well-organised approach. We present opportunities across
+              residential and commercial categories and help you understand which options fit your goals.
             </p>
             <p>
               Our office is based in Goregaon East, Mumbai, and our team is available by phone and WhatsApp to answer

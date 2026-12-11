@@ -19,6 +19,8 @@ type EnquiryFormProps = {
   sourcePage: string
   propertyName?: string
   propertyId?: string
+  propertyLocation?: string
+  propertyConfiguration?: string
   defaultEnquiryType?: EnquiryType
   variant?: 'general' | 'property'
   className?: string
@@ -42,6 +44,8 @@ export function EnquiryForm({
   sourcePage,
   propertyName,
   propertyId,
+  propertyLocation,
+  propertyConfiguration,
   defaultEnquiryType = 'general',
   variant = 'general',
   className,
@@ -67,7 +71,13 @@ export function EnquiryForm({
     const request: EnquiryRequest = {
       ...values,
       propertyRequirement: isPropertyVariant
-        ? `Enquiry about ${propertyName ?? 'a property'}`
+        ? [
+            `Enquiry about ${propertyName ?? 'a property'}`,
+            propertyLocation ? `Location: ${propertyLocation}` : '',
+            propertyConfiguration ? `Configuration: ${propertyConfiguration}` : '',
+          ]
+            .filter(Boolean)
+            .join(' | ')
         : values.propertyRequirement,
       propertyName: propertyName ?? '',
       propertyId: propertyId ?? '',
